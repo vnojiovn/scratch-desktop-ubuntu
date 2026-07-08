@@ -1,0 +1,89 @@
+html,
+body {
+    background-color: #855CD6;
+    color: white;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+    color: currentColor;
+    text-decoration: none;
+}
+
+a:hover {
+    filter: brightness(0.9);
+}
+
+.aboutBox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 420px;
+    text-align: center;
+}
+
+.aboutLogo {
+    max-width: 110px;
+    max-height: 110px;
+    margin-bottom: 12px;
+}
+
+.aboutText {
+    margin: 0;
+}
+
+.aboutText h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.aboutText h3 {
+    margin: 12px 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.aboutText p {
+    margin: 6px 0;
+    line-height: 1.45;
+}
+
+.aboutDetails {
+    width: 100%;
+    margin: 12px auto;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.aboutDetails td {
+    padding: 4px 8px;
+}
+
+.aboutDetails td:first-child {
+    text-align: left;
+    font-weight: 600;
+    width: 38%;
+}
+
+.aboutDetails td:last-child {
+    text-align: left;
+     white-space: nowrap;
+}
+
+.aboutText hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,.35);
+    margin: 18px 0;
+}
+
+.aboutFooter {
+    margin-top: 12px;
+    font-size: 13px;
+    opacity: .9;
+}
