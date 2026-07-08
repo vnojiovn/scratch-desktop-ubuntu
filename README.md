@@ -1,6 +1,7 @@
 # Scratch Desktop 3.32.0 (Ubuntu)
 
 Bản build tùy chỉnh của Scratch Desktop dành cho Ubuntu, nhằm khắc phục một số hạn chế của bản Desktop gốc.
+
 Version: 3.32.0
 Repository:
 https://github.com/scratchfoundation/scratch-desktop
@@ -8,7 +9,7 @@ https://github.com/scratchfoundation/scratch-desktop
 ## Thay đổi
 
 * Hoàn thiện bản dịch tiếng Việt (bổ sung các chuỗi còn thiếu).
-* Việt hóa cửa sổ **About**.
+* Việt hóa và bổ sung nội dung cửa sổ **About**.
 * Sửa lỗi biểu tượng không hiển thị đúng khi ghim ứng dụng lên Dock trên GNOME Wayland.
 * Bổ sung hỗ trợ build gói `.deb`.
 
